@@ -1,0 +1,3 @@
+# config.py
+MAX_PLAYER_HP = 100
+MAX_PLAYER_MANA = 50

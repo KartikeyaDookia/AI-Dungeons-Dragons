@@ -1,0 +1,5 @@
+numpy
+scikit-fuzzy
+openai
+torch
+transformers
